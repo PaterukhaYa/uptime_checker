@@ -1,0 +1,6 @@
+{
+  "targets": [
+    { "url": "https://google.com", "interval": 5 },
+    { "url": "8.8.8.8", "interval": 3 }
+  ]
+}
